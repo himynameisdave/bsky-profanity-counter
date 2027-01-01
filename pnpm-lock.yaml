@@ -25,8 +25,8 @@ importers:
         version: 0.4.6
     devDependencies:
       '@himynameisdave/oxlint-config':
-        specifier: ~2.3.0
-        version: 2.3.0(oxlint@1.98.0)
+        specifier: ~2.5.0
+        version: 2.5.0(oxlint@1.98.0)
       '@types/node':
         specifier: ^22.16.0
         version: 22.16.0
@@ -245,12 +245,12 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@himynameisdave/oxlint-config@2.3.0':
-    resolution: {integrity: sha512-kGMPwDOBtrGWi6EFFrxI/M4iMwpvw7ZlTYhuHo0s0g8ULmKJNnl8lsPT+VC1f2JDXXkomn72EvWzlXO1aKGFQQ==}
+  '@himynameisdave/oxlint-config@2.5.0':
+    resolution: {integrity: sha512-b8Rs9ZC/jU4jA21jvMkPHjMFgch2CVnRm57vZLzOK7hprtLW7Qk17SV2UNsp8aR48gtVi/I3hS+yNfmJ96nEmA==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
-      oxlint: '>=1.90.0 <2'
-      oxlint-tsgolint: '>=7.0.2003'
+      oxlint: '>=1.96.0 <2'
+      oxlint-tsgolint: '>=7.0.2009'
     peerDependenciesMeta:
       oxlint-tsgolint:
         optional: true
@@ -1268,7 +1268,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@himynameisdave/oxlint-config@2.3.0(oxlint@1.98.0)':
+  '@himynameisdave/oxlint-config@2.5.0(oxlint@1.98.0)':
     dependencies:
       eslint-plugin-bunisms: 0.11.0
       oxlint: 1.98.0
