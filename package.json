@@ -35,7 +35,7 @@
     "obscenity": "^0.4.6"
   },
   "devDependencies": {
-    "@himynameisdave/oxlint-config": "~2.3.0",
+    "@himynameisdave/oxlint-config": "~2.5.0",
     "@types/node": "^22.16.0",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
